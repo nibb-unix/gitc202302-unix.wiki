@@ -5,7 +5,7 @@
 
 ## 講義について
 * [[日程|Program]]
-* [[講義資料|Docs]]
+* [[講義資料|https://github.com/nibb-unix/gitc202302-unix/wiki#講義資料]]
 * [[演習問題|Exercise]]
 * [[よくある質問|FAQ]]
 * [[正誤表|Errata]]
