@@ -12,7 +12,7 @@
 
 ## 参考
 * [[UNIXコマンド早見表|commands]]
-* [[RNA-Seq入門 Wiki|https://github.com/nibb-gitc/gitc2022sep-rnaseq]](2022/9 開催)
+* [[RNA-Seq入門 Wiki|https://github.com/nibb-gitc/gitc2022sep-rnaseq/wiki]](2022/9 開催)
 #### [[Wikiトップ|https://github.com/nibb-unix/gitc202302-unix/wiki/]]
 
 ## アンケート
