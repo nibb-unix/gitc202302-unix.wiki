@@ -1,3 +1,5 @@
+## 100名超の方がご参加される都合上、個別での演習環境の準備については対応いたしかねます。あらかじめご了承ください。
+
 ### Macに解析用ソフトウェアをインストール
 
 1. [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202302-unix/blob/main/documents/terminal.pdf) に従って、Command Line Tools と Homebrew をインストール
