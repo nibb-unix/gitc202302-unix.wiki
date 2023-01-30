@@ -39,7 +39,7 @@
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは内山准教授まで (uchiyama＠nibb.ac.jp：＠は半角に)
 
 #### 講義資料補足
-* [[macOSにおけるhomebrewの使い方|]]
+* [[macOSにおけるhomebrewの使い方|https://github.com/nibb-unix/gitc202302-unix/blob/main/documents/brew.pdf]]
 * [[qsub 実行例|qsub]]
 
 ## 演習問題
