@@ -82,6 +82,14 @@ ls MG_[!mpos]*.fastq
 * Control-D はコマンドへの「入力の終わり」 (正確にはファイルの終わり、EOF = End Of File)　コマンドの途中で入力待ちの状態に「入力終了」を告げる
 * Control-C は実行中のプロセスに割り込みシグナルを送ってプロセスを終了させる
 
+#### gzip と bzip2 の違いは？
+
+* 圧縮アルゴリズムが異なる。gzipは DEFLATEアルゴリズム、 bzip2は BURROW-WHEELER変換アルゴリズムが用いられている。
+* 一般的にbzip2のほうが圧縮率が高く、変換時間がより長くかかる。
+* テキスト形式のファイルにはgzipのほうが効率がよいと言われている。
+
+参考） https://askanydifference.com/difference-between-gzip-and-bzip2-with-table/
+
 ## R入門
 #### ```row.names=列番号``` で行の名前として指定した列では、その列の名前がなくなる
  * 「行の名前」として使われた列はデータフレームの変量としては取り除かれる。データではない列の名前も必要なくなるので消える
