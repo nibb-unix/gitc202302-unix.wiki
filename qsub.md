@@ -1,16 +1,12 @@
+bias5 上で実行する。新たなディレクトリを作って、入力ファイルをコピー
 
-ファイルコピー （ローカル端末上からbias5へ）
+    % cd
+    % mkdir qsub_test
+    % cd qsub_test
+    % cp ~/gitc/data/5_NGS/ecoli.fastq .
+    % cp ~/gitc/data/5_NGS/ecoli_genome.fa .
 
-    % cd ~/gitc/data/5_ngs
-    % scp ecoli.fastq ecoli_genome.fa user@bias5.nibb.ac.jp:
-
-bias5 にログイン
-
-    % ssh user@bias5.nibb.ac.jp
-    password: （パスワード）
-    [user@bias5-login ~] （ログインした状態）
-
-ファイルを作成
+qsub用スクリプトを作成
 
     [user@bias5-login ~] emacs exec_bowtie2.sh
 
