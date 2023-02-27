@@ -22,8 +22,6 @@
 
 ## 講義資料 
 
-* [[講義資料に関する注意事項|terms]] 
-
 カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 #### 2/8分
 * [[ゲノムインフォマティクス・トレーニングコース概要|https://github.com/nibb-unix/gitc202302-unix/blob/main/textbook/0_intro.pdf]]
@@ -38,7 +36,9 @@
 * [[UNIXによるテキストファイル処理|https://github.com/nibb-unix/gitc202302-unix/blob/main/textbook/7_text.pdf]]
 * [[おわりに|https://github.com/nibb-unix/gitc202302-unix/blob/main/textbook/8_closing.pdf]]
 
-講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは内山准教授まで (uchiyama＠nibb.ac.jp：＠は半角に)
+* 使用する講義資料、サンプルデータおよび講義動画の著作権は基礎生物学研究所に帰属します。引用等のお問い合わせは内山准教授まで (uchiyama＠nibb.ac.jp：＠は半角に)
+* 使用する講義資料、サンプルデータおよび講義動画は個人的な使用範囲内でお使いいただけますが、営利目的での使用、複製、加工、転載、販売、再配布は一切禁止致します。
+* ダウンロードした講義資料、サンプルデータおよび講義動画に関連して参加者に直接的または間接的に発生する一切の損害（ハードウェア、ソフトウェアの破損、不具合等を含む。また、通常損害、特別損害、結果損害を問わない）および第三者からなされる請求について、基礎生物学研究所はその責任を一切負いません。
 
 #### 講義資料補足
 * [[macOSにおけるhomebrewの使い方|https://github.com/nibb-unix/gitc202302-unix/blob/main/documents/brew.pdf]]
