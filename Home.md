@@ -22,6 +22,8 @@
 
 ## 講義資料 
 
+* [[講義資料に関する注意事項|terms]] 
+
 カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 #### 2/8分
 * [[ゲノムインフォマティクス・トレーニングコース概要|https://github.com/nibb-unix/gitc202302-unix/blob/main/textbook/0_intro.pdf]]
